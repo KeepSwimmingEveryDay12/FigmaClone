@@ -1,0 +1,7 @@
+bootstrap------> screen types 6
+XXL------>extra extra large --> 	≥1400px
+XL------->extra large ---->	        ≥1200px
+LG------->large screen----------->	≥992px
+MD------->medium device----->    	≥768px
+SM------->small device-------->	        ≥576px
+XS------->extra small device---->	<576px

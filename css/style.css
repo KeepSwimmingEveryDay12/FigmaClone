@@ -1,0 +1,274 @@
+*{
+    font-family: "Inter", sans-serif;
+}
+.whatsappbtn{
+    border: 1px solid #27AE60;
+    padding: 10px 18px;
+    color: #27AE60;
+    font-size: 16px;
+    border-radius: 8px;
+}
+.whatsappbtn i{
+    color: #27AE60;
+}
+.whatsappbtn:hover{
+    border: 1px solid #27AE60; 
+    color: #27AE60;
+}
+.callus{
+    padding: 10px 18px;
+    border: 1px solid ;
+    background: linear-gradient(to right,#0ACEFE,#2699FB);
+    color: white;
+    border-radius: 8px;
+    border: 1px solid linear-gradient(#0ACEFE,#2699FB);
+}
+.bannerContent h1{
+    font-size: 52px;
+    font-weight: 700;
+}
+.bannerContent h1 span{
+    color: #2699FB;
+    background: url("../images/Vector\ 63.png" ) no-repeat bottom;
+}
+.bannerContent p{
+    font-size: 22px;
+}
+.bannerContent ul{
+    list-style: none;
+}
+.bannerContent ul li{
+    font-size: 22px;
+}
+.bannerContent ul li i{
+    color: #2699FB;
+}
+.bannerContentBtn button{
+    width: 50%;
+    border-radius: 8px;
+    padding : 10px 0px;
+    border: 1px solid  #D0D5DD;
+    margin-top: 16px;
+}
+.bannerContentBtn button:first-child{
+    background: linear-gradient(to right,#0ACEFE,#2699FB);
+    color: white;
+    border: 1px solid #2699FB;
+}
+.bannerForm{
+    padding: 40px;
+    border-radius: 8px;
+
+}
+.bannerForm h3{
+    font-size: 18px;
+    font-weight: 700;
+}
+.bannerForm button{
+    width: 100%;
+    background: linear-gradient(to right,#0ACEFE,#2699FB);
+    border: none;
+    color: white;
+}
+.containerContent{
+    border-radius: 8px;
+}
+.containerContent h1{
+    color: #2699FB;
+    font-size: 30px;
+    font-weight: 700px;
+}
+.containerContent P{
+    font-size: 16px;
+    font-weight: 400;
+    color: #43505B;
+    line-height: 24px;
+}
+.hilight-section{
+    background-color:#F7FAFF;
+}
+.hilight-section h1{
+    font-size: 36px;
+    font-weight: 700;
+    color: #0A2134;
+}
+.hilight-section p{
+    font-size: 18px;
+}
+.hilightItems h4{
+    font-size: 20px;
+    font-weight: 600;
+}
+.hilightItems p{
+    font-size: 14px;
+}
+.hilight-section button{
+    padding: 16px 48px;
+    border-radius: 8px;
+    background: linear-gradient(to right,#0ACEFE,#2699FB);
+    border: none;
+    color: white;
+}
+.careerSection h2{
+    font-size: 44px;
+}
+.careerSectionItem{
+    border-radius: 8px;
+}
+.careerSectionItemImg img{
+    border-radius: 8px;
+}
+.careerSectionItem h5{
+    font-size: 16px;
+    font-weight: 600;
+}
+.ceritficationSection{
+    background-color: #F7FAFF;
+}
+.ceritficationSectionContent h1{
+    font-weight: 700;
+    font-size: 36px;
+}
+.ceritficationSectionContent {
+    font-weight: 400;
+    font-size: 18px;
+}
+.ceritficationSectionContentLeft{
+    background: white;
+    border-radius: 8px;
+}
+.ceritficationSectionContentLeft h4{
+    font-weight: 600;
+    font-size: 20px;
+}
+.ceritficationSectionContentLeft P{
+    font-weight: 400;
+    font-size: 16px;
+}
+.ceritficationSectionBtn{
+    font-weight: 700;
+    font-size: 20px;
+    color: white;
+    background: linear-gradient(to right,#0ACEFE,#2699FB);
+    padding: 16px 48px;
+    border-radius: 8px;
+    border: none;
+}
+/* .certificationSectionImg {
+    position: relative;
+    display: inline-block;
+} */
+
+/* First and third images stay in normal flow */
+/* .certificationSectionImg .img-1, 
+.certificationSectionImg .img-3 {
+    position: relative;
+    z-index: 1; /* Keep them in background */
+
+/* } */
+/* Second image overlaps the first and third */
+/* .certificationSectionImg .img-2 { */
+    /* position: absolute; */
+    /* top: 50%;  Adjust to your needs */
+    /* left: 50%; Adjust to your needs */
+    /* transform: translate(-50%, -50%); Center the image */
+    /* z-index: 2; Make sure it's on top */
+/* } */
+.curriculumSection h1{
+    font-size: 44px;
+    font-weight: 700;
+}
+.curriculumSection p{
+    font-size: 18px;
+    font-weight: 400;
+}
+.digitalSection h1{
+    font-size: 36px;
+    font-weight: 700;
+}
+.digitalSection p{
+    font-size: 14px;
+    font-weight: 400;
+}
+.digitalSectionItems h6{
+    font-size: 16px;
+    font-weight: 700;
+}
+.digitalSectionItems{
+    border-radius: 8px;
+    border: 1px solid #F2F4F7;
+}
+.digitalSectionBtn{
+    padding: 16px 48px;
+    border-radius: 8px;
+    background: linear-gradient(to right,#0ACEFE,#2699FB);
+    border: none;
+    color: white;
+}
+.studentSectionItem{
+    border-radius: 8px;
+}
+.studentSection h1{
+    font-size: 44px;
+    font-weight: 700;
+}
+.studentSection p{
+    font-size: 18px;
+    font-weight: 400;
+}
+.studentSectionItemContent h4{
+    font-size: 20px;
+    font-weight: 600;
+}
+.studentSectionItemContent p{
+    font-size: 15px;
+    font-weight: 400;
+}
+.studentSectionItemP{
+    /* border: 3px solid yellow; */
+    font-size: 18px;
+    font-weight: 400;
+}
+.studentSectionLast{
+    background: linear-gradient(to right,#0ACEFE,#2699FB);
+    border-radius: 8px;
+}
+.studentSectionLast h1{
+    color: white;
+    font-size: 44px;
+    font-weight: 700;
+}
+.studentSectionLast p{
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+}
+.studentSectionLastBtn{
+    padding: 16px 48px;
+    border-radius: 8px;
+    background: white;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+    color: black;   
+    margin-bottom: 12px;
+}
+.FAQContainer{
+    background: #F7FAFF;
+}
+.footer{
+    background: #0A2540;
+}
+.footerRow p{
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+}
+.lastFooter{
+    border-top: 1.2px solid white;
+    background: #0A2540;
+    color: white;
+}
+.lastFooter a{
+    color: white;
+}

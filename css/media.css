@@ -1,0 +1,109 @@
+@media only screen and (min-width:200px) and (max-width:575px) {
+    .btn-outer{
+        position: fixed;
+        bottom: 0px;
+        background-color: white;
+        padding: 5px 0px;
+        width: 100%;
+        left: 0;
+        justify-content: center !important;
+    }
+    .whatsappbtn,.callus{
+        padding: 7px 15px;
+    }
+    .bannerContent h1{
+        font-size: 28px;
+        font-weight: 700;
+        text-align: center;
+        line-height: 35px;
+    }
+    .bannerContent br{
+        display: none;
+    }
+    .bannerContent p,.bannerContent ul li{
+        font-size: 16px;
+    }
+    .bannerContentBtn{
+        flex-direction: column;
+    }
+    .bannerContentBtn button{
+        width: 100%;
+    }
+    .bannerForm{
+        padding: 20px;
+    
+    }
+    .hilight-section h1{
+        font-size: 24px;
+    }
+    .hilight-section p{
+        font-size: 14px;
+    }
+    .hilight-section button{
+        width: 100%;
+    }
+    .careerSection h2{
+        font-size: 30px;
+    }
+    .careerSection p{
+        font-size: 15px;
+    }
+    .ceritficationSectionBtn{
+        font-weight: 500;
+        font-size: 20px;
+        width: 100%;
+        color: white;
+        background: linear-gradient(to right,#0ACEFE,#2699FB);
+        padding: 16px 48px;
+        border-radius: 8px;
+        border: none;
+    }
+    .studentSection h1{
+        font-size: 24px;
+        font-weight: 400;
+    }
+    .studentSection p{
+        font-size: 14px;
+        font-weight: 400;
+        padding: 30px;
+    }
+    .studentSectionLast h1{
+        font-size: 16px;
+        font-weight: 700;
+    }
+    .studentSectionLast p{
+        font-size: 12px;
+        font-weight: 400;
+    }
+    .studentSectionLastBtn{
+        padding: 12px;
+        border-radius: 8px;
+        background: white;
+        font-size: 12px;
+        font-weight: 700;
+        border: none;
+        color: black;   
+    }
+}
+@media (min-width: 1400px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1170px;
+    }
+}
+@media only screen and (min-width:576px) and (max-width:991px){
+    .hilight-section button{
+        width: 100%;
+    }
+    .ceritficationSectionBtn{
+        width: 100%;
+    }
+    .studentSectionLastBtn{
+        padding: 16px;
+        border-radius: 8px;
+        background: white;
+        font-size: 16px;
+        font-weight: 700;
+        border: none;
+        color: black;   
+    }
+}
